@@ -17,7 +17,7 @@ classDiagram
     }
 
     class TipoCelda {
-        <<enumeration>>
+        <<enumeracion>>
         PASILLO
         ENTRADA
         SALIDA
