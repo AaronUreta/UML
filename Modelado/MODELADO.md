@@ -32,11 +32,11 @@ classDiagram
     Laberinto "1" --> "1" Celda : inicio
     Laberinto "1" --> "1" Celda : fin
     Laberinto "1" *-- "1..*" Celda : contiene
-    Celda "1" --> "0..4" Celda : vecinos (adyacencia)
+    Celda "1" --> "0..4" Celda : vecinos
     Celda "0..1" --> "0..1" Celda : padre
-    Celda --> TipoCelda : es de tipo
+    Celda --> TipoCelda : tipo
     Buscador ..> Laberinto : explora
     Buscador ..> Celda : navega
 
-    note for Celda "Sin matrices ni arrays:\nLa adyacencia se modela mediante\nreferencias directas entre objetos.\nLos muros (#) no generan instancias."
+    note for Celda "Sin matrices ni arrays<br/>Cada Celda apunta directo a sus vecinos<br/>Los muros no generan objetos"
 ```
